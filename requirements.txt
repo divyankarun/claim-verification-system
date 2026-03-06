@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langgraph
+langchain_core
+langchain_community
+motor
+pydantic
+easyocr
+sentence-transformers
+python-multipart
+Pillow
